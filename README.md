@@ -51,9 +51,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | C++ | `.cpp` |
 | C# | `.cs` |
 | Go | `.go` |
-| Rust | `.rs` |
-| Kotlin | `.kt` |
-| Swift | `.swift` |
+|
 | SQL | `.sql` |
 
 ---
